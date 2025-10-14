@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GrowCalc</string>
+
+    <string-array name="frequency_options">
+        <item>Annually</item>
+        <item>Semi-Annually</item>
+        <item>Quarterly</item>
+        <item>Monthly</item>
+        <item>Daily</item>
+    </string-array>
+</resources>
